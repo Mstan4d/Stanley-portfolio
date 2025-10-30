@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Oforma Obinna Stanley — Portfolio</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- AOS (Animate on Scroll) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Typed.js (typing animation) -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+<body>
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <div class="brand" onclick="location.href='#home'">
+        <h1>Oforma Obinna Stanley</h1>
+        <p class="title">Web Designer &amp; Builder</p>
+      </div>
+
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">
+        <i class="fa fa-bars"></i>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#architecture" class="nav-link">Architecture</a>
+        <a href="#web" class="nav-link">Web Design</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text" data-aos="fade-right">
+          <h2 class="hi">Hi — I’m <span class="name">Oforma Obinna Stanley</span></h2>
+          <h3 class="typed-line"><span id="typed"></span></h3>
+          <p class="hero-sub">I design modern spaces and craft intuitive digital experiences that solve real problems.</p>
+          <div class="hero-ctas">
+            <a href="#architecture" class="btn btn-primary">View Architecture</a>
+            <a href="#web" class="btn btn-outline">View Web Projects</a>
+          </div>
+        </div>
+
+        <div class="hero-image" data-aos="fade-left">
+          <div class="image-card">
+            <img src="images/opening.jpeg" alt="architectural placeholder">
+            <div class="image-caption">Architecture & Web Design — portfolio preview</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARCHITECTURE GRID -->
+    <section id="architecture" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Architecture &amp; Construction</h2>
+        <p class="section-sub" data-aos="fade-up" data-aos-delay="80">Selected residential and commercial projects — design, construction and site supervision.</p>
+
+        <div class="projects-grid" data-aos="fade-up" data-aos-delay="120">
+          <!-- Project 1 -->
+          <article class="project-card" id="eneka" data-aos="zoom-in">
+            <div class="thumb">
+              <img src="images/eneka img3.jpeg" alt="Residential Apartment — Eneka Link Road">
+            </div>
+            <div class="card-body">
+              <h3>Residential Apartment — Eneka Link Road</h3>
+              <p class="role">Design &amp; Site Supervision — Port Harcourt</p>
+              <p class="desc">2-storey complex: six 2-bedroom units and three 1-bedroom units. Oversaw design and on-site construction.</p>
+              <button href="#eneka"  class="view-btn" onclick="openGallery('project1')" data-target="eneka">View Project</button>
+     
+              <!-- Project Card -->
+             <div class="project">
+                 
+             </div>
+
+          <!-- Hidden popup for Project 1 -->
+         <div id="project1" class="modal">
+            <span class="close" onclick="closeGallery('project1')">&times;</span>
+           <div class="modal-content">
+            <img src="images/eneka img2.jpeg" alt="Project 1 Image 1">
+            <img src="images/eneke img1.jpeg" alt="Project 1 Image 2">
+         </div>
+           </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" id="ozuoba" data-aos="zoom-in" data-aos-delay="60">
+            <div class="thumb">
+              <img src="images/enugu img1.jpeg" alt="4-Bedroom Duplex — Ozuoba">
+            </div>
+            <div class="card-body">
+              <h3>4-Bedroom Duplex — Ozuoba</h3>
+              <p class="role">Architectural Design</p>
+              <p class="desc">Concept-to-design execution focusing on natural lighting and efficient spatial layout.</p>
+              <a href="#ozuoba" class="view-btn" data-target="ozuoba">View Project</a>
+
+        
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card" id="rupokwu" data-aos="zoom-in" data-aos-delay="120">
+            <div class="thumb">
+              <img src="images/bungalow 2.jpeg" alt="3-Bedroom Bungalow — Rupokwu">
+            </div>
+            <div class="card-body">
+              <h3>3-Bedroom Bungalow — Rupokwu</h3>
+              <p class="role">Design &amp; Construction</p>
+              <p class="desc">Full design and build delivery from foundation to finishing with a focus on cost-efficiency.</p>
+               <button href="#rupokwu"  class="view-btn" onclick="openGallery('project3')" data-target="rupokwu">View Project</button>
+                    <!-- Hidden popup for Project 3 -->
+         <div id="project3" class="modal">
+            <span class="close" onclick="closeGallery('project3')">&times;</span>
+           <div class="modal-content">
+            <img src="images/bungalow 1.jpeg" alt="Project 1 Image 1">
+            <img src="images/bungalow 3.jpeg" alt="Project 3 Image 2">
+         </div>
+           </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card" id="mile3" data-aos="zoom-in" data-aos-delay="180">
+            <div class="thumb">
+              <img src="images/rumuokor cons (1).jpg" alt="Shopping Plaza — Mile 3">
+            </div>
+            <div class="card-body">
+              <h3>Shopping Plaza (21 shops) — Mile 3</h3>
+              <p class="role">Construction &amp; Site Supervision (Tiger Foods)</p>
+              <p class="desc">Managed construction workflows, quality control and safety for a 21-unit retail plaza.</p>
+              <a href="#mile3" class="view-btn" data-target="mile3">View Project</a>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card" id="mrtony" data-aos="zoom-in" data-aos-delay="240">
+            <div class="thumb">
+              <img src="images/tony const2.jpg" alt="Mixed Residential — Mr. Tony">
+            </div>
+            <div class="card-body">
+              <h3>Mixed Residential — Mr. Tony</h3>
+              <p class="role">Site Supervision</p>
+              <p class="desc">Supervised a mixed unit development (2x2-bed, 2x1-bed, and a duplex) ensuring finish quality.</p>
+              <a href="#mrtony" class="view-btn" data-target="mrtony">View Project</a>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card" id="all saints chapel" data-aos="zoom-in" data-aos-delay="120">
+            <div class="thumb">
+              <img src="images/all saints chap cons1 (2).jpg" alt="chapel construction - all saints agip">
+            </div>
+            <div class="card-body">
+              <h3>chapel construction - All saints agip</h3>
+              <p class="role">supervision &amp; Construction</p>
+              <p class="desc">Full supervision to delivery from foundation to finishing with a focus on cost-efficiency.</p>
+               <button href="#all-saints"  class="view-btn" onclick="openGallery('project6')" data-target="all-saints">View Project</button>
+                    <!-- Hidden popup for Project 6 -->
+         <div id="project6" class="modal">
+            <span class="close" onclick="closeGallery('project6')">&times;</span>
+           <div class="modal-content">
+            <img src="images/all saints chap cons1 (1).jpg" alt="Project 1 Image 1">
+            <img src="images/all saints chap cons1 (4).jpg" alt="Project 4 Image 2">
+            <img src="images/all saints chap cons1 (3).jpg" alt="Project 3 Image 3">
+         </div>
+           </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- WEB PROJECTS -->
+    <section id="web" class="section">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Web Design Projects</h2>
+        <p class="section-sub" data-aos="fade-up" data-aos-delay="60">Frontend &amp; full-stack work — responsive sites and web platforms.</p>
+
+        <div class="projects-grid" data-aos="fade-up" data-aos-delay="120">
+          <!-- RentEasy -->
+          <article class="project-card" id="renteasy" data-aos="zoom-in">
+            <div class="thumb">
+              <img src="images/rent easy (1).jpeg" width="100%" height="600px" type="application/pdf">
+            </div>
+            <div class="card-body">
+              <h3>RentEasy — Housing App</h3>
+              <p class="role">Full Stack Development</p>
+              <p class="desc">Peer-to-peer rental platform with listing features, user dashboards and verification systems.</p>
+              <a href="#renteasy" class="view-btn" data-target="renteasy">View Project</a>
+            </div>
+          </article>
+
+          <!-- Jetic -->
+          <article class="project-card" id="jetic" data-aos="zoom-in" data-aos-delay="60">
+            <div class="thumb">
+             <embed id="pdfViewer" src="file/zed updated.pdf" width="100%" height="600px" type="application/pdf">
+            </div>
+
+            <div class="card-body">
+              <h3>Jetic — Portfolio Website</h3>
+              <p class="role">Frontend Design &amp; Development</p>
+              <p class="desc">Responsive personal portfolio built using HTML, CSS and JavaScript with a focus on performance.</p>
+              <button onclick="changePDF('file/zed updated.pdf')">View Project</button>
+            </div>
+          </article>
+
+          <!-- Solid Concept -->
+          <article class="project-card" id="solidconcept" data-aos="zoom-in" data-aos-delay="120">
+            <div class="thumb">
+              <img src="images/solid concept.jpeg" alt="Solid Concept">
+            </div>
+            <div class="card-body">
+              <h3>Solid Concept — Brand Portfolio</h3>
+              <p class="role">UI / Brand Web Design</p>
+              <p class="desc">Brand portfolio site highlighting product concepts and visual identity elements for a local business.</p>
+              <a href="#solidconcept" class="view-btn" data-target="solidconcept">View Project</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-alt contact-section">
+      <div class="container contact-grid" data-aos="fade-up">
+        <div class="contact-card">
+          <h2>Let’s talk</h2>
+          <p>If you’d like to collaborate, hire, or ask about a project — reach out.</p>
+
+          <ul class="contact-list">
+  <li><i class="fa fa-phone"></i> <a href="tel:+2348149113218">+234 814 911 3218</a></li>
+  <li><i class="fa fa-envelope"></i> <a href="mailto:oformaobinnastan@gmail.com">oformaobinnastan@gmail.com</a></li>
+  <li><i class="fa fa-map-marker-alt"></i> Port Harcourt, Nigeria</li>
+  <li class="socials" style="margin-top:15px;">
+    <a href="https://www.linkedin.com/in/yourprofile" target="_blank" aria-label="LinkedIn" class="social-icon"><i class="fab fa-linkedin"></i></a>
+    <a href="https://www.instagram.com/yourprofile" target="_blank" aria-label="Instagram" class="social-icon"><i class="fab fa-instagram"></i></a>
+    <a href="https://github.com/yourusername" target="_blank" aria-label="GitHub" class="social-icon"><i class="fab fa-github"></i></a>
+    <a href="https://wa.me/2348149113218" target="_blank" aria-label="WhatsApp" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://twitter.com/@ObinnaOforma" target="_blank" aria-label="Twitter" class="social-icon"><i class="fab fa-twitter"></i></a>
+  </li>
+</ul>
+        </div>
+
+        <div class="contact-form">
+          <h3>Quick message</h3>
+          <form onsubmit="alert('This is email was not sent successfully'); return false;">
+            <label>
+              <span>Name</span>
+              <input type="text" placeholder="Your name" required>
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" placeholder="you@gmail.com" required>
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea placeholder="Brief message..." rows="5" required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p>© <span id="year"></span> Oforma Obinna Stanley — Web Designer &amp; Builder</p>
+        <p class="small">Design: Modern &amp; Bold • Theme: Navy + Gold</p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <!-- Main JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
